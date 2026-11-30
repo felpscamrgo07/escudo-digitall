@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escudo Digital - Leis e Sinais de Golpe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f7fb;
+      color: #162032;
+      line-height: 1.5;
+    }
+
+    body.alto-contraste {
+      background-color: #000000;
+      color: #ffffff;
+    }
+
+    header {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 28px 20px;
+    }
+
+    body.alto-contraste header {
+      background-color: #000000;
+      border-bottom: 2px solid #fde047;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    main {
+      padding: 24px 20px 44px;
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    .barra-acessibilidade {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    button {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #1e3a8a;
+      background-color: #ffffff;
+      color: #162032;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    body.alto-contraste .card,
+    body.alto-contraste .mensagem-suspeita {
+      background-color: #111111;
+      color: #ffffff;
+      border-color: #fde047;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #d5dfec;
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .mensagem-suspeita {
+      background-color: #fef2f2;
+      border: 1px dashed #b91c1c;
+      border-radius: 8px;
+      padding: 12px;
+      margin: 10px 0 14px;
+      font-family: Consolas, monospace;
+      word-break: break-word;
+    }
+
+    .link-alerta {
+      color: #b91c1c;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    body.alto-contraste .link-alerta {
+      color: #fde047;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Escudo Digital: Direitos na Internet e Sinais de Golpe</h1>
+      <p>Resumo das leis digitais (LGPD, Marco Civil da Internet e CDC) e exemplos de mensagens com links suspeitos para identificar riscos.</p>
+      <div class="barra-acessibilidade">
+        <button type="button" id="btn-aumentar">Aumentar fonte (A+)</button>
+        <button type="button" id="btn-diminuir">Diminuir fonte (A-)</button>
+        <button type="button" id="btn-contraste">Alto contraste</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="leis">
+      <h2>Leis que Protegem o Usuario Online</h2>
+
+      <div class="card">
+        <h3>LGPD (Lei n. 13.709/2018)</h3>
+        <p>Protege dados pessoais (nome, CPF, e-mail, localizacao) e dados sensiveis (saude, biometria, religiao, opiniao politica e origem racial).</p>
+        <ul>
+          <li>Saber quais dados estao sendo utilizados;</li>
+          <li>Corrigir informacoes incorretas, pedir exclusao ou retirar o consentimento;</li>
+          <li>Exigencia de seguranca digital e fiscalizacao da ANPD.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Marco Civil da Internet (Lei n. 12.965/2014)</h3>
+        <p>Define principios, direitos e deveres do uso da internet no Brasil.</p>
+        <ul>
+          <li>Neutralidade da rede (tratamento igual do conteudo online pelas operadoras);</li>
+          <li>Liberdade de expressao com responsabilidade legal (sem crimes virtuais, odio ou noticias falsas);</li>
+          <li>Privacidade e protecao de registros de navegacao.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Codigo de Defesa do Consumidor (CDC)</h3>
+        <p>Garante nas compras online os mesmos direitos das compras presenciais, com informacoes claras sobre preco, pagamento, prazo, produto e trocas.</p>
+        <ul>
+          <li>Direito de arrependimento (Art. 49): desistir em ate 7 dias apos o recebimento ou assinatura;</li>
+          <li>Protecao contra cobrancas indevidas, golpes virtuais, clausulas abusivas e descumprimento de ofertas;</li>
+          <li>Apoio de orgaos como o Procon e da Justica.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="desafio">
+      <h2>Hora do Desafio: Mensagens com Links Suspeitos</h2>
+
+      <div class="card">
+        <h3>Exemplo 1: Falsa taxa de entrega</h3>
+        <div class="mensagem-suspeita">
+          "Sua encomenda ficou retida por falta de pagamento de taxa. Pague hoje para nao ser devolvida: <span class="link-alerta">http://entrega-taxa-br.info/pagar</span>"
+        </div>
+        <p><strong>Elementos que indicam risco:</strong> dominio externo (.info) diferente do site oficial, cobranca inesperada e ameaca de devolucao.</p>
+        <p><strong>Sinais de alerta:</strong></p>
+        <ul>
+          <li>URL suspeita e conexao http:// em vez de endereco oficial verificado;</li>
+          <li>Pressao com urgencia ("pague hoje" / "nao ser devolvida").</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Exemplo 2: Falso premio com pedido de dados</h3>
+        <div class="mensagem-suspeita">
+          "Parabens! Voce ganhou um vale-presente de R$ 1.500. Resgate agora preenchendo seu CPF e cartao: <span class="link-alerta">https://premio-relampago-2026.xyz/resgate</span>"
+        </div>
+        <p><strong>Elementos que indicam risco:</strong> premio repentino sem sorteio previo, dominio incomum (.xyz) e pedido de dados pessoais e financeiros.</p>
+        <p><strong>Sinais de alerta:</strong></p>
+        <ul>
+          <li>Oferta exagerada com urgencia ("resgate agora");</li>
+          <li>Solicitacao de CPF e dados de cartao para liberar suposto brinde.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Exemplo 3: Falso alerta de bloqueio de conta</h3>
+        <div class="mensagem-suspeita">
+          "Aviso de seguranca: detectamos acesso suspeito. Confirme sua senha agora ou sua conta sera suspensa em 2 horas: <span class="link-alerta">https://seguranca-acesso-conta.com/login</span>"
+        </div>
+        <p><strong>Elementos que indicam risco:</strong> pagina de login externa imitando autenticacao para roubar senha e prazo curto de bloqueio.</p>
+        <p><strong>Sinais de alerta:</strong></p>
+        <ul>
+          <li>Ameaca de suspensao em pouco tempo para gerar panico;</li>
+          <li>Link de login enviado por mensagem em vez de abrir o canal oficial diretamente.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var tamanhoFonte = 16;
+
+      document.getElementById("btn-aumentar").addEventListener("click", function () {
+        if (tamanhoFonte < 24) {
+          tamanhoFonte += 2;
+          document.body.style.fontSize = tamanhoFonte + "px";
+        }
+      });
+
+      document.getElementById("btn-diminuir").addEventListener("click", function () {
+        if (tamanhoFonte > 12) {
+          tamanhoFonte -= 2;
+          document.body.style.fontSize = tamanhoFonte + "px";
+        }
+      });
+
+      document.getElementById("btn-contraste").addEventListener("click", function () {
+        document.body.classList.toggle("alto-contraste");
+      });
+    })();
+  </script>
+</body>
+</html>
